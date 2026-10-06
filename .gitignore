@@ -20,3 +20,11 @@ marionette/presets/preset.json
 dist/
 build/
 *.egg-info/
+
+# Local retarget experiments and diagnostic scripts
+/diagnose_*.py
+/inspect_*.py
+/test_mhx*.py
+/verify_mhx*.py
+/marionette-38.7.2-mixamo-retarget/
+/marionette-38.7.2-mixamo-*.zip
